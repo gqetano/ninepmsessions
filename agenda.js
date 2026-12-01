@@ -54,7 +54,15 @@
     if (!keys.length) {
       const note = document.createElement("p");
       note.className = "agenda-empty";
-      note.textContent = "Le date della stagione arrivano a breve.";
+      // Messaggio valido in ogni momento della stagione: piccolo, in grigio, con la mail.
+      const mail = document.createElement("a");
+      mail.href = "mailto:9pmsessions@gmail.com";
+      mail.textContent = "9pmsessions@gmail.com";
+      note.append(
+        "Al momento non ci sono date disponibili: riprova tra qualche giorno. Per qualsiasi informazione scrivici a ",
+        mail,
+        "."
+      );
       list.append(note);
       return;
     }

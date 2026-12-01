@@ -282,9 +282,14 @@ button.agenda-slot[aria-pressed="true"] {
 .agenda-empty {
   grid-column: 1 / -1;
   margin: 0;
-  padding: 1.2rem 0;
-  font-size: var(--content-font-size);
-  line-height: 1;
+  padding: 0.7rem 0;
+  font-size: var(--form-font-size);
+  line-height: 1.2;
+  color: color-mix(in srgb, currentColor 50%, transparent);
+}
+
+.agenda-empty a {
+  color: inherit;
 }
 
 /* Spazio in fondo all'Agenda: anche se le date stanno tutte nello schermo,
